@@ -1,0 +1,50 @@
+{
+  "PPF": {
+    "limit": 150000,
+    "duration": "15 years",
+    "tax_benefit": "Full - Section 80C",
+    "interest_rate": "7.1%",
+    "description": "Public Provident Fund - Safe long-term investment"
+  },
+  "ELSS": {
+    "limit": 150000,
+    "duration": "3 years",
+    "tax_benefit": "Full - Section 80C",
+    "avg_returns": "12-15%",
+    "description": "Equity Linked Savings Scheme - Mutual fund with tax benefits"
+  },
+  "NPS": {
+    "limit": 150000,
+    "duration": "Until retirement",
+    "tax_benefit": "Full - Section 80C + Additional 50K u/s 80CCD(1B)",
+    "description": "National Pension System - Retirement planning"
+  },
+  "FDs": {
+    "limit": null,
+    "duration": "Flexible",
+    "tax_benefit": "Interest taxable as per slab",
+    "description": "Fixed Deposits - Safe but taxable income"
+  },
+  "NSC": {
+    "limit": null,
+    "duration": "5/10 years",
+    "tax_benefit": "Interest is tax-free",
+    "interest_rate": "7.7%",
+    "description": "National Savings Certificate - Safe government scheme"
+  },
+  "Life_Insurance": {
+    "limit": 150000,
+    "tax_benefit": "Full - Section 80C",
+    "description": "Term/Endowment Insurance premiums are tax-deductible"
+  },
+  "Home_Loan_Interest": {
+    "limit": 200000,
+    "tax_benefit": "Full - Section 24",
+    "description": "Home loan interest deduction - Self-occupied property"
+  },
+  "Medical_Insurance": {
+    "limit": 25000,
+    "tax_benefit": "Section 80D - Individual; 50K for senior citizens",
+    "description": "Health insurance premium deduction"
+  }
+}

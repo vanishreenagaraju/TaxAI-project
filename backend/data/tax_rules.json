@@ -1,0 +1,76 @@
+{
+  "FY2025-26": {
+    "regime": "new_tax_regime",
+    "standard_deduction": 75000,
+    "rebate_87a_limit": 1200000,
+    "rebate_87a_max": 60000,
+    "brackets": [
+      {
+        "min": 0,
+        "max": 400000,
+        "rate": 0,
+        "note": "No tax + standard deduction 75K"
+      },
+      {
+        "min": 400001,
+        "max": 800000,
+        "rate": 5
+      },
+      {
+        "min": 800001,
+        "max": 1200000,
+        "rate": 10
+      },
+      {
+        "min": 1200001,
+        "max": 1600000,
+        "rate": 15
+      },
+      {
+        "min": 1600001,
+        "max": 2000000,
+        "rate": 20
+      },
+      {
+        "min": 2000001,
+        "max": 2400000,
+        "rate": 25
+      },
+      {
+        "min": 2400001,
+        "max": 10000000,
+        "rate": 30
+      }
+    ],
+    "investments": {
+      "PPF": {
+        "limit": 150000,
+        "tax_benefit": "full"
+      },
+      "ELSS": {
+        "limit": 150000,
+        "tax_benefit": "full"
+      },
+      "NPS": {
+        "limit": 150000,
+        "tax_benefit": "full"
+      },
+      "Life_Insurance": {
+        "limit": 150000,
+        "tax_benefit": "full"
+      },
+      "Home_Loan_Interest": {
+        "limit": 200000,
+        "tax_benefit": "full"
+      },
+      "Medical_Insurance": {
+        "limit": 25000,
+        "tax_benefit": "full"
+      },
+      "Charitable_Donations": {
+        "limit": null,
+        "tax_benefit": "50%"
+      }
+    }
+  }
+}

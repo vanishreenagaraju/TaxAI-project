@@ -1,0 +1,32 @@
+# ── Core Flask ───────────────────────────────────────────────────────────────
+Flask==2.3.3
+flask-cors==4.0.0          # enables CORS for Vite dev server ↔ Flask
+requests==2.31.0
+python-dotenv==1.0.0
+Werkzeug==2.3.7
+
+# ── Data & ML  (Windows-compatible pre-built wheels) ─────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+scipy==1.13.1
+joblib==1.4.2
+
+# ── RAG: Sentence Transformers (encodes tax documents into embeddings) ────────
+sentence-transformers==2.7.0
+torch==2.2.2          # CPU-only build is fine; sentence-transformers requires torch
+transformers==4.40.2
+huggingface-hub==0.23.4
+
+# ── RAG: FAISS (vector similarity search) ────────────────────────────────────
+# Windows/Mac/Linux CPU:
+faiss-cpu==1.8.0
+
+# ── Database ─────────────────────────────────────────────────────────────────
+mysql-connector-python==8.4.0
+
+# ── Production server (Linux/Mac only — comment out on Windows) ───────────────
+# gunicorn==21.2.0
+
+# ── Optional: ChromaDB (skip if install fails — FAISS is used instead) ────────
+# chromadb==0.5.0

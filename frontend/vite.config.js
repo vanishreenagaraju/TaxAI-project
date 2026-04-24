@@ -1,0 +1,21 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5173,
+    proxy: {
+      // All /api/* calls → Flask backend
+      '/api': {
+        target: 'http://localhost:5000',
+        changeOrigin: true,
+      },
+      // Auth endpoints (no /api prefix) → Flask backend
+      '/login':  { target: 'http://localhost:5000', changeOrigin: true },
+      '/signup': { target: 'http://localhost:5000', changeOrigin: true },
+      '/logout': { target: 'http://localhost:5000', changeOrigin: true },
+      '/me':     { target: 'http://localhost:5000', changeOrigin: true },
+    },
+  },
+})
